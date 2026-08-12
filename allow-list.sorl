@@ -1,10 +1,10 @@
 [SwitchyOmega Conditions]
 ; Require: SwitchyOmega >= 2.3.2
-; Update Date: 2024/07/16
+; Update Date: 2025/07/05
 ; Author: Pluwen
 ; Usage: https://github.com/FelisCatus/SwitchyOmega/wiki/RuleListUsage
 
-; IP 地址段
+; 内网 IP 地址段
 10.*.*.*
 100.64.*.*
 127.*.*.*
@@ -14,11 +14,16 @@
 ; cn 域名都不走代理
 *.cn
 
+; *.中国 域名
+*.xn--fiqs8s
+
 ; 其他域名
 *.00cdn.com
 *.0daydown.com
 *.0o0.ooo
 *.10010.com
+*.10086.com
+*.10086cloud.com
 *.114la.com
 *.114yygh.com
 *.115.com
@@ -54,6 +59,7 @@
 *.360buyimg.com
 *.360doc.com
 *.360in.com
+*.360safe.com
 *.36kr.com
 *.39.net
 *.3dmgame.com
@@ -81,6 +87,7 @@
 *.91118.com
 *.91mjw.com
 *.99.com
+*.a9vg.com
 *.aaplimg.com
 *.abchina.com
 *.accuweather.com
@@ -100,6 +107,7 @@
 *.air-matters.com
 *.air-matters.io
 *.airbnb.com
+*.aito.auto
 *.aiwebcom.com
 *.aixifan.com
 *.aizhan.com
@@ -116,6 +124,7 @@
 *.alibabausercontent.com
 *.alicdn.com
 *.alicloudccp.com
+*.alidns.com
 *.alikunlun.com
 *.alikunlun.net
 *.alimama.com
@@ -139,6 +148,8 @@
 *.ant.design
 *.antfin-inc.com
 *.antfin.com
+*.antgroup.com
+*.antpcdn.com
 *.anw.red
 *.anyway.fm
 *.anzhi.com
@@ -202,6 +213,7 @@
 *.biliapi.net
 *.bilibili.com
 *.bilibili.tv
+*.bilicomic.com
 *.biligame.com
 *.biligame.net
 *.bilivideo.com
@@ -222,6 +234,7 @@
 *.btyingshi.com
 *.bumimi.com
 *.bybbs.org
+*.byd.com
 *.bytecdntp.com
 *.ca001.com
 *.cachemoment.com
@@ -231,11 +244,12 @@
 *.ccb.com
 *.ccgslb.com
 *.ccgslb.net
+*.cckefu.net
+*.cckefu3.com
 *.cctv.com
 *.cctvpic.com
 *.cdn-apple.com
 *.cdn.hockeyapp.net
-*.cdn.jsdelivr.net
 *.cdnbee.com
 *.cdndm.com
 *.cdndm5.com
@@ -290,6 +304,7 @@
 *.coolpad.com
 *.cootekservice.com
 *.cowtransfer.com
+*.cqvip.com
 *.csair.com
 *.csdn.net
 *.css-js.com
@@ -301,6 +316,7 @@
 *.d7vg.com
 *.damengxiang.me
 *.dandanplay.com
+*.dangbei.com
 *.dangdang.com
 *.daocloud.io
 *.datagrand.com
@@ -310,6 +326,7 @@
 *.deepin.com
 *.deepin.org
 *.deepinos.org
+*.deepseek.com
 *.deliwenku.com
 *.dfcfw.com
 *.dgtle.com
@@ -328,9 +345,11 @@
 *.dmzj.com
 *.dns.com
 *.dnspao.com
+*.doc88.com
 *.docer.com
 *.docin.com
 *.docschina.org
+*.doh.pub
 *.dopa.com
 *.douban.*
 *.douban.com
@@ -338,6 +357,9 @@
 *.doubanio.com
 *.doubleclick.net
 *.douyin.com
+*.douyincdn.com
+*.douyinliving.com
+*.douyinvod.com
 *.douyu.com
 *.douyutv.com
 *.doyoo.net
@@ -372,6 +394,7 @@
 *.enkj.com
 *.epicgames.com
 *.epubw.com
+*.erp321.com
 *.etao.com
 *.eudic.net
 *.ewei.com
@@ -389,18 +412,22 @@
 *.fiio.com
 *.fir.im
 *.firefox.com
+*.fj12379.com
+*.fjdzyz.com
 *.fjgdwl.com
 *.fjhxbank.com
 *.fliggy.com
 *.flomoapp.com
 *.flow.ci
 *.flyertea.com
+*.fnnas.com
 *.fontke.com
 *.foundertype.com
 *.foxirj.com
 *.frdic.com
 *.freebuf.com
 *.freeziti.com
+*.fromgeek.com
 *.futu5.com
 *.futunn.com
 *.fydeos.com
@@ -424,6 +451,7 @@
 *.gitee.io
 *.godic.net
 *.golaravel.com
+*.goofish.com
 *.googletagmanager.com
 *.gratisography.com
 *.growingio.com
@@ -445,7 +473,6 @@
 *.hdbits.org
 *.hdchina.org
 *.hddolby.com
-*.hdfans.org
 *.hdhome.org
 *.hdsky.me
 *.hdslb.com
@@ -455,12 +482,14 @@
 *.hexun.com
 *.hexunimg.com
 *.hicloud.com
+*.hihonor.com
 *.hikvision.com
 *.hitv.com
 *.hiwifi.com
 *.homestyler.com
 *.hommk.com
 *.hongxiu.com
+*.honor.com
 *.hostbuf.com
 *.hostker.com
 *.hotmail.com
@@ -475,6 +504,7 @@
 *.huijistatic.com
 *.huijiwiki.com
 *.hujiang.com
+*.hunan-bank.com
 *.huomao.com
 *.hupu.com
 *.huxiu.com
@@ -517,12 +547,14 @@
 *.indienova.com
 *.infinitynewtab.com
 *.infoq.com
+*.insta360.com
 *.installbi.me
 *.intercomcdn.com
 *.ip-api.com
 *.ip-cdn.com
 *.ip.la
 *.ip.sb
+*.ip138.com
 *.ipip.net
 *.iplaysoft.com
 *.ipv6-test.com
@@ -536,6 +568,7 @@
 *.iteye.com
 *.ithome.com
 *.itjuzi.com
+*.ixigua.com
 *.jandan.net
 *.java.com
 *.javaeye.com
@@ -546,6 +579,7 @@
 *.jdkindle.com
 *.jdpay.com
 *.jetbrains.com
+*.jfdaily.com
 *.jfrft.com
 *.jhdec.com
 *.jianguoyun.com
@@ -567,7 +601,6 @@
 *.jqhtml.com
 *.js.design
 *.jsdelivr.com
-*.jsdelivr.net
 *.juejin.im
 *.juji.tv
 *.kaiyanapp.com
@@ -632,6 +665,7 @@
 *.lecloud.com
 *.leetcode-cn.com
 *.lemicp.com
+*.lenovo.net
 *.lenovomobile.com
 *.letv.com
 *.letvimg.com
@@ -674,6 +708,7 @@
 *.madsrevolution.net
 *.magi.com
 *.mail4geek.com
+*.mamecn.com
 *.manmanbuy.com
 *.maoyan.com
 *.maoyun.tv
@@ -702,9 +737,11 @@
 *.mgtv.com
 *.mi-img.com
 *.mi.com
+*.mianshiya.com
 *.miaopai.com
 *.microbit.org
 *.midifan.com
+*.mihoyo.com
 *.mikanani.me
 *.minapp.com
 *.mindstore.io
@@ -797,6 +834,7 @@
 *.paipai.com
 *.panda.tv
 *.panduoduo.net
+*.paperpass.com
 *.passthepopcorn.me
 *.pc6.com
 *.pcbeta.com
@@ -808,6 +846,7 @@
 *.phonegap100.com
 *.phpcomposer.com
 *.piaoquantv.com
+*.picc.com
 *.pingan.com
 *.pingwest.com
 *.planetmeican.com
@@ -826,6 +865,7 @@
 *.pterclub.com
 *.pythonclub.org
 *.qbox.me
+*.qcc.com
 *.qcloud.com
 *.qcloudcdn.com
 *.qcwgg.com
@@ -836,6 +876,7 @@
 *.qhimg.com
 *.qhmsg.com
 *.qhres.com
+*.qianxin.com
 *.qichacha.com
 *.qidian.com
 *.qihucdn.com
@@ -861,6 +902,7 @@
 *.qudong.com
 *.qunar.com
 *.qweather.com
+*.qwen.ai
 *.qyer.com
 *.qyerstatic.com
 *.rapoo.com
@@ -870,6 +912,7 @@
 *.redacted.ch
 *.renren.com
 *.renrenche.com
+*.renrendoc.com
 *.researchgate.net
 *.rework.tools
 *.rkecloud.com
@@ -894,11 +937,14 @@
 *.sc115.com
 *.sciencedirect.com
 *.sciencemag.org
+*.sciminer.tech
+*.scofd.com
 *.scomper.me
 *.sdbeta.com
 *.sdo.com
 *.seafile.com
 *.seele.tech
+*.seewo.com
 *.segmentfault.com
 *.sekorm.com
 *.servicewechat.com
@@ -952,9 +998,6 @@
 *.staticfile.org
 *.steamcn.com
 *.steamcontent.com
-*.steamdb.info
-*.steampowered.com
-*.steamstatic.com
 *.subhd.tv
 *.sui.com
 *.suning.com
@@ -967,6 +1010,7 @@
 *.talkingdata.com
 *.tangdou.com
 *.tangdouddn.com
+*.tangdouedn.com
 *.tanx.com
 *.taobao.com
 *.taobao.org
@@ -979,16 +1023,17 @@
 *.tcl.com
 *.teambition.com
 *.teamviewer.com
+*.teandy.com
 *.tencent-cloud.com
 *.tencent-cloud.net
 *.tencent.com
 *.tencentmind.com
+*.tengshiauto.com
 *.tenpay.com
 *.tenxcloud.com
 *.test-ipv6.com
 *.tgbus.com
 *.thefuture.top
-*.thetype.com
 *.thomsonreuters.com
 *.tianyancha.com
 *.tietuku.com
@@ -1082,6 +1127,7 @@
 *.weixinbridge.com
 *.weiyun.com
 *.westlakemuseum.com
+*.wey.com
 *.whatismyip.com
 *.wht.im
 *.wiley.com
@@ -1102,9 +1148,11 @@
 *.xclient.info
 *.xdccpro.com
 *.xf9168.com
+*.xhscdn.com
 *.xiachufang.com
 *.xiami.com
 *.xiami.net
+*.xiaobien.com
 *.xiaoe-tech.com
 *.xiaoe-tools.com
 *.xiaohongshu.com
@@ -1139,6 +1187,7 @@
 *.xywy.com
 *.yamibo.com
 *.yangkeduo.com
+*.yangwangauto.com
 *.yaohuo.me
 *.yd-jxt.com
 *.ydstatic.com
@@ -1195,3 +1244,8 @@
 *.zku.net
 *.znyj365.com
 *.zto.com
+*.qweather.com
+*.qianwen.com
+*.lingguang.com
+cn.bing.com
+

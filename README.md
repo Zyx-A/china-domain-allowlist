@@ -18,3 +18,7 @@ https://github.com/pluwen/china-domain-allowlist/raw/main/allow-list.sorl
 
 ## 作者
 * [Pluwen](https://twitter.com/pluwen)
+
+## Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=pluwen/china-domain-allowlist&type=Date)](https://star-history.dera.page/#pluwen/china-domain-allowlist&Date)
